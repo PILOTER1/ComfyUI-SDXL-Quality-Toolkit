@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "checkpoint": "REPLACE_WITH_EXACT_CHECKPOINT_NAME",
+  "vae": "REPLACE_WITH_VAE_OR_BUILT_IN",
+  "comfyui_version": "RECORD_VERSION",
+  "resolution": {
+    "width": 1024,
+    "height": 1024
+  },
+  "sampler": "euler",
+  "scheduler": "normal",
+  "steps": 30,
+  "cfg": 6.0,
+  "denoise": 1.0,
+  "seed": 123456789,
+  "loras": [],
+  "prompt_file": "prompt-template.txt",
+  "tested": false,
+  "notes": "Example metadata only. Replace values with settings actually tested."
+}

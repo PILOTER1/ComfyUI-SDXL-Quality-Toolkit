@@ -1,0 +1,14 @@
+POSITIVE PROMPT
+[subject and action], [composition], [environment],
+clear focal point, coherent lighting, readable silhouette,
+consistent character design, detailed face, expressive eyes,
+natural proportions, clean linework, intentional color palette
+
+NEGATIVE PROMPT
+low quality, blurry, jpeg artifacts, malformed anatomy,
+bad hands, fused fingers, extra fingers, missing fingers,
+extra limbs, duplicated subject, inconsistent face,
+poor composition, unwanted text, watermark, logo
+
+Replace template phrases with checkpoint-appropriate wording.
+A negative prompt is not a guarantee against errors; inspect and iterate.
